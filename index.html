@@ -564,7 +564,7 @@ const COL={w:['kg','Wdh.'],b:['+ kg','Wdh.'],t:['Sekunden'],c:['Minuten','km']};
 const wos=()=>Object.entries(S.workouts).filter(x=>x[1]).map(([id,x])=>({id,...x})),done=()=>wos().filter(x=>x.end).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:b.t0-a.t0),active=()=>wos().find(x=>!x.end&&!x.man),drafts=()=>wos().filter(x=>!x.end&&x.man);
 const plans=()=>Object.entries(S.plans).filter(x=>x[1]).map(([id,x])=>({id,...x})).sort((a,b)=>a.t-b.t);
 const full=(k,s)=>k==='w'||k==='b'?s.b>0:s.a>0;
-const setTxt=(k,s)=>k==='w'?`${nf(s.a||0,2)} kg × ${nf(s.b)}`:k==='b'?`${s.a>0?'+'+nf(s.a,2)+' kg × ':''}${nf(s.b)}${s.a>0?'':' Wdh.'}`:k==='t'?`${nf(s.a)} s`:`${nf(s.a,1)} min${s.b>0?', '+nf(s.b,2)+' km':''}`;
+const setTxt=(k,s)=>k==='w'?(s.a>0?`${nf(s.a,2)} kg × ${nf(s.b)}`:`${nf(s.b)} Wdh.`):k==='b'?`${s.a>0?'+'+nf(s.a,2)+' kg × ':''}${nf(s.b)}${s.a>0?'':' Wdh.'}`:k==='t'?`${nf(s.a)} s`:`${nf(s.a,1)} min${s.b>0?', '+nf(s.b,2)+' km':''}`;
 const vol=w=>w.ex.reduce((a,e)=>a+(e.k==='w'?e.s.reduce((q,s)=>q+(s.a||0)*(s.b||0),0):0),0),nSets=w=>w.ex.reduce((a,e)=>a+e.s.length,0);
 const best=(k,l)=>l.reduce((m,s)=>Math.max(m,(k==='b'?s.b:s.a)||0),0),unitOf=k=>({w:'kg',b:'Wdh.',t:'s',c:'min'})[k];
 const lastOf=(n,not)=>{for(const w of done())if(w.id!==not){const e=w.ex.find(x=>x.n===n);if(e?.s.length)return{e,date:w.date}}return null};
