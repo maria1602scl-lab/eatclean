@@ -4,7 +4,7 @@ Deutsches Ernährungstagebuch für den Browser: Kalorien und Nährwerte, eigene 
 
 ## Veröffentlichen
 
-**Settings > Pages** öffnen, bei **Branch** `main` und `/ (root)` wählen, **Save** klicken. Danach läuft die App unter <https://maria1602scl-lab.github.io/eatclean./>.
+**Settings > Pages** öffnen, bei **Branch** `main` und `/ (root)` wählen, **Save** klicken. Danach läuft die App unter <https://maria1602scl-lab.github.io/eatclean/>.
 
 ## Aufs Handy legen
 
