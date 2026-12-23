@@ -1,6 +1,6 @@
 /* Macht die App offline nutzbar. Nach Änderungen an den Lebensmitteldaten die Nummer erhöhen. */
-const NAME = 'eatclean-1';
-const KERN = ['./', 'schrift.woff2', 'foods.json', 'beliebt.json', 'icon-192.png', 'manifest.webmanifest'];
+const NAME = 'eatclean-2';
+const KERN = ['./', 'schrift.woff2', 'foods.json', 'beliebt.json', 'scanner.js', 'icon-192.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(NAME).then(c => c.addAll(KERN)).then(() => self.skipWaiting()));
