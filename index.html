@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:"Rethink Sans";src:url(schrift.woff2) format("woff2");font-weight:400 800;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#131312);--ink:light-dark(#1c1c1a,#f1eee7);--soft:light-dark(#6b675f,#a8a49a);--line:light-dark(#e4e0d7,#34332f);--field:light-dark(#f0ede5,#242421);--sun:#1c1c1a;--on:#f5f2ec;--plum:light-dark(#1c1c1a,#f5f2ec);--acc:light-dark(#4f6351,#a3b59f);--red:light-dark(#a8392a,#f09a86)}
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#131312);--ink:light-dark(#1c1c1a,#f1eee7);--soft:light-dark(#6b675f,#a8a49a);--line:light-dark(#e4e0d7,#34332f);--field:light-dark(#f0ede5,#242421);--sun:#1c1c1a;--on:#f5f2ec;--plum:light-dark(#1c1c1a,#f5f2ec);--acc:light-dark(#2f5d43,#5f9a76);--ring:#437f59;--red:light-dark(#a8392a,#f09a86)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;min-height:100%}
@@ -36,7 +36,7 @@ label{display:block;font-weight:600;font-size:15px}label>input,label>select{marg
 </head>
 <body>
 <style>
-.hero :focus-visible,.dh :focus-visible{outline-color:#a3b59f}.hero{background:var(--sun);color:var(--on);padding-block:10px 22px}
+.hero :focus-visible,.dh :focus-visible{outline-color:#7fb295}.hero{background:var(--sun);color:var(--on);padding-block:10px 22px}
 .hero button{color:var(--on)}
 .logo svg{width:25px;height:25px;vertical-align:-5px;margin-right:5px;fill:currentColor}.logo{display:block;text-align:center;font-weight:800;font-size:24px;line-height:1.1;letter-spacing:-.03em;padding-top:4px}
 .date{display:flex;justify-content:space-between;align-items:center}
@@ -49,7 +49,7 @@ label{display:block;font-weight:600;font-size:15px}label>input,label>select{marg
 .plate span{font-size:15px}
 .mac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;font-size:14px}
 .mac b{display:block;font-size:15px}.bar{height:9px;border-radius:9px;background:#f5f2ec2b;margin-block:4px;overflow:hidden}
-.bar i{display:block;height:100%;background:#f5f2ec;border-radius:9px}
+.bar i{display:block;height:100%;background:var(--ring);border-radius:9px}
 #note{padding:10px 14px;background:var(--field);border-radius:12px;margin-top:14px;font-size:14px}#note:empty{display:none}
 .meal{padding-block:18px;border-bottom:1px solid var(--line)}
 .meal .add{width:46px;height:46px;border-radius:50%;background:var(--plum);color:var(--bg);font-size:27px;line-height:1;padding:0;flex:none}
@@ -64,7 +64,7 @@ nav a{display:grid;place-content:center;justify-items:center;height:64px;font-si
 nav a[aria-current=page]{color:var(--plum)}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <main id="view">
-<section class="hero"><div class="wrap"><span class="logo"><svg viewBox="110 130 820 820" aria-hidden="true"><path fill-rule="evenodd" d="M778 540L232 540C240 690 345 800 480 800C560 800 625 770 690 742L775 800C690 825 600 888 480 888C280 888 130 730 130 520C130 310 275 152 470 152C650 152 780 290 780 490ZM238 465L680 465C668 330 590 240 478 240C350 240 255 330 238 465Z"/><path d="M908 715C810 685 735 725 685 778L697 828L775 800C740 850 700 880 660 908C780 945 890 860 908 715Z"/></svg>eatclean.</span><div class="date"><h1 style="margin:12px auto">Heute</h1></div><div class="plate"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="84" fill="none" stroke="#383733" stroke-width="12"/></svg><div><span>Tagebuch wird geladen</span></div></div></div></section>
+<section class="hero"><div class="wrap"><span class="logo"><svg viewBox="110 130 820 820" aria-hidden="true"><path fill-rule="evenodd" d="M778 540L232 540C240 690 345 800 480 800C560 800 625 770 690 742L775 800C690 825 600 888 480 888C280 888 130 730 130 520C130 310 275 152 470 152C650 152 780 290 780 490ZM238 465L680 465C668 330 590 240 478 240C350 240 255 330 238 465Z"/><path d="M908 715C810 685 735 725 685 778L697 828L775 800C740 850 700 880 660 908C780 945 890 860 908 715Z"/></svg>eatclean.</span><div class="date"><h1 style="margin:12px auto">Heute</h1></div><div class="plate"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="84" fill="none" stroke="#2e2d2a" stroke-width="12"/></svg><div><span>Tagebuch wird geladen</span></div></div></div></section>
 </main>
 <nav aria-label="Bereiche"><div>
 <a href="#tagebuch"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></svg>Tagebuch</a>
@@ -92,13 +92,13 @@ textarea{width:100%;min-height:112px;border:1.5px solid var(--line);border-radiu
 #k-img{max-width:100%;max-height:220px;border-radius:12px;justify-self:center}
 .kr{border-bottom:1px solid var(--line);padding-bottom:14px;display:grid;gap:8px}.kr .g{width:104px;flex:none}
 .hb{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;background:#f5f2ec;color:#1c1c1a;font-weight:700;text-decoration:none}
-.chk{width:30px;height:30px;min-height:30px;border-radius:9px;border:2px solid var(--soft);flex:none;display:grid;place-items:center;color:transparent;font-weight:800}.on .chk{background:var(--plum);border-color:var(--plum);color:var(--bg)}
+.chk{width:30px;height:30px;min-height:30px;border-radius:9px;border:2px solid var(--soft);flex:none;display:grid;place-items:center;color:transparent;font-weight:800}.on .chk{background:var(--acc);border-color:var(--acc);color:var(--bg)}
 .ck{display:flex;width:100%;gap:12px;align-items:center;text-align:left;padding:8px 0;line-height:1.3}.ck small{display:block;color:var(--soft);font-size:14px}.done .t{text-decoration:line-through;color:var(--soft)}
 .cam{position:relative;background:#000;border-radius:14px;overflow:hidden;aspect-ratio:4/3}.cam video{width:100%;height:100%;object-fit:cover;display:block}.cam::after{content:"";position:absolute;inset:28% 8%;border:3px solid #f5f2ec;border-radius:12px}
 .wk{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;height:120px;align-items:end;margin-top:18px}.wk i{display:block;background:#f5f2ec;border-radius:5px 5px 0 0;min-height:2px}.wl{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;font-size:13px;text-align:center;margin-top:5px}
 .ex{border-bottom:1px solid var(--line);padding-bottom:14px}.set{display:grid;grid-template-columns:22px minmax(0,1fr) minmax(0,1fr) 44px 32px;gap:8px;align-items:center;margin-top:8px}.set.one{grid-template-columns:22px minmax(0,1fr) 44px 32px}.set.calm{grid-template-columns:22px minmax(0,1fr) minmax(0,1fr) 32px}.set.one.calm{grid-template-columns:22px minmax(0,1fr) 32px}.set input{text-align:center;padding:0 4px}.set button{padding:0;width:100%}.set .chk{width:44px;height:44px}.sh{font-size:13px;color:var(--soft);text-align:center;margin-top:8px}.sh>*{min-height:0}
 .gt{display:flex;gap:22px;align-items:baseline}.gt b{font-size:38px;font-weight:800;line-height:1}
-:root{--far:light-dark(#bdb9af,#6b6861);--eq:light-dark(#dcd8ce,#45433e);--eq2:light-dark(#98948a,#9f9b91);--mb:light-dark(#eeebe3,#282825);--mm:light-dark(#dcd8ce,#3c3b37);--mr2:light-dark(#b5c4b1,#4f604e)}
+:root{--far:light-dark(#bdb9af,#6b6861);--eq:light-dark(#dcd8ce,#45433e);--eq2:light-dark(#98948a,#9f9b91);--mb:light-dark(#eeebe3,#282825);--mm:light-dark(#dcd8ce,#3c3b37);--mr2:light-dark(#a9c6b3,#34543f)}
 .fig{background:var(--field);border-radius:16px;padding:6px}#fx{display:block;width:100%;height:auto;max-height:300px}.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px}.frames svg{display:block;width:100%;height:auto;background:var(--field);border-radius:12px}
 .th{display:block;width:64px;height:48px;background:var(--field);border-radius:10px}.thw{width:64px;min-height:48px;flex:none}.thb{padding:0;flex:none;min-height:48px;border-radius:10px}.exr{border-bottom:1px solid var(--line)}.exr .it{border-radius:0}.inf{color:var(--plum)}
 .ml{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:center}.ml>svg{width:100%;height:auto}@media(max-width:440px){.ml{grid-template-columns:minmax(0,1fr)}.ml>svg{max-width:300px;margin:auto}}
@@ -112,7 +112,7 @@ dl{margin:0}dl div{display:flex;justify-content:space-between;padding-block:7px;
 .days{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;height:190px;position:relative;margin-top:26px}
 .days button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0;height:100%;border-radius:4px}
 .days i{display:block;width:100%;max-width:46px;background:var(--on);border-radius:6px 6px 0 0}
-.days .goal{position:absolute;left:0;right:0;border-top:2px dashed #a3b59f;pointer-events:none;font-size:13px;font-weight:600;color:#bccab8}
+.days .goal{position:absolute;left:0;right:0;border-top:2px dashed #7fb295;pointer-events:none;font-size:13px;font-weight:600;color:#bccab8}
 .lab{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;font-size:13px;text-align:center;margin-top:6px}
 .pad{padding-block:22px}.stack>*+*{margin-top:16px}
 #wsvg{width:100%;height:190px;display:block;margin-top:10px}
@@ -405,7 +405,7 @@ function diary(){
   const ml=S.days[date]?.water||0,cups=Math.max(8,Math.min(20,ml/250+1));
   const v=(i,u)=>(miss[i]?'mind. ':'')+g1(t[i])+' '+u;
   return`<section class="hero"><div class="wrap"><span class="logo"><svg viewBox="110 130 820 820" aria-hidden="true"><path fill-rule="evenodd" d="M778 540L232 540C240 690 345 800 480 800C560 800 625 770 690 742L775 800C690 825 600 888 480 888C280 888 130 730 130 520C130 310 275 152 470 152C650 152 780 290 780 490ZM238 465L680 465C668 330 590 240 478 240C350 240 255 330 238 465Z"/><path d="M908 715C810 685 735 725 685 778L697 828L775 800C740 850 700 880 660 908C780 945 890 860 908 715Z"/></svg>eatclean.</span><div class="date"><button data-a="day" data-n="-1" aria-label="Tag zurück">‹</button><h1>${esc(dayLabel(date))}</h1><button data-a="day" data-n="1" aria-label="Tag vor" ${date>=shift(today(),7)?'disabled':''}>›</button></div>
-  <div class="plate"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="84" fill="none" stroke="#383733" stroke-width="12"/>${fr>0?`<circle cx="100" cy="100" r="84" fill="none" stroke="#f5f2ec" stroke-width="12" stroke-linecap="round" stroke-dasharray="${fr*C} ${C}" transform="rotate(-90 100 100)"/>`:''}</svg><div>${ready?`<b class="num">${nf(Math.abs(left))}</b><span>kcal ${left>=0?'übrig':'über dem Ziel'}</span><span class="num">${nf(t[KC])} von ${nf(G.k)}</span>`:'<span>Tagebuch wird geladen</span>'}</div></div>
+  <div class="plate"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="84" fill="none" stroke="#2e2d2a" stroke-width="12"/>${fr>0?`<circle cx="100" cy="100" r="84" fill="none" stroke="var(--ring)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${fr*C} ${C}" transform="rotate(-90 100 100)"/>`:''}</svg><div>${ready?`<b class="num">${nf(Math.abs(left))}</b><span>kcal ${left>=0?'übrig':'über dem Ziel'}</span><span class="num">${nf(t[KC])} von ${nf(G.k)}</span>`:'<span>Tagebuch wird geladen</span>'}</div></div>
   <div class="mac">${mac('Kohlenhydrate',t[CA],G.c)}${mac('Eiweiß',t[PR],G.p)}${mac('Fett',t[FA],G.f)}</div></div></section>
   <div class="wrap"><p id="note">${esc(note)}</p>${ready?`<button class="go kib" data-a="ki">${ai?'Mit KI eintragen':'Essen beschreiben'}</button><div class="two" style="margin-top:10px"><button class="sec" data-a="scan">Barcode scannen</button><button class="sec" data-a="sug">Was kann ich noch essen?</button></div>`:''}${ready&&!G.set?`<p style="padding-top:14px" class="mut">2.000 kcal ist der allgemeine EU-Referenzwert. <a href="#ziele" style="color:var(--plum);font-weight:600">Eigenes Ziel berechnen</a></p>`:''}
   ${MEALS.map(([k,n])=>{const m=l.filter(e=>e.m===k),s=sum(m).t,y=items(shift(date,-1)).some(e=>e.m===k);return`<section class="meal"><div class="row"><div class="gr"><h2>${n}</h2><span class="mut num">${m.length?nf(s[KC])+' kcal':'Noch nichts eingetragen'}</span></div><button class="add" data-a="add" data-m="${k}" aria-label="${n}: Lebensmittel hinzufügen" ${ready?'':'disabled'}>+</button></div>
