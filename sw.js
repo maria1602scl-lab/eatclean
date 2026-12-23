@@ -1,5 +1,5 @@
 /* Macht die App offline nutzbar. Nach Änderungen an den Lebensmitteldaten die Nummer erhöhen. */
-const NAME = 'eatclean-4';
+const NAME = 'eatclean-5';
 const KERN = ['./', 'schrift.woff2', 'foods.json', 'beliebt.json', 'scanner.js', 'icon-192.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => {
